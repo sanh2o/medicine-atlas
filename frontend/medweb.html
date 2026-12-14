@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Medicine Web: Endless 4-Key Atlas of Pharmacology, Law &amp; Manufacturing</title>
+  <meta name="description" content="4-key traversable knowledge graph of medicines (1796–2035): cross-border brands across US, France, UK, India, Japan and Canada, patent cliffs, IP law doctrines, manufacturing platforms, application science, and grandmaster study quiz.">
+  <link rel="stylesheet" href="/styles.css?v=48">
+  <link rel="stylesheet" href="/medweb.css?v=2">
+</head>
+<body class="mw-body">
+  <header class="masthead mw-masthead">
+    <div class="masthead-inner mw-masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <div class="mw-title-row">
+          <h1>Medicine Web</h1>
+          <span class="mw-edition-badge">ENDLESS 4-KEY ATLAS · 1796–2035</span>
+        </div>
+        <p class="brand-sub"><strong>Pharmacology, cross-border brands, IP law &amp; manufacturing</strong> woven into one keyboard-traversable network. Walk history with <kbd>←</kbd><kbd>→</kbd>, cross borders &amp; drug classes with <kbd>↑</kbd>, and inspect manufacturing &amp; patent doctrines with <kbd>↓</kbd>.</p>
+      </div>
+      <div class="masthead-stats" id="mw-stats" aria-live="polite">
+        <div class="stat-pill"><span class="stat-label">Explored</span><span class="stat-val">—</span></div>
+        <div class="stat-pill"><span class="stat-label">Connections</span><span class="stat-val">—</span></div>
+        <div class="stat-pill"><span class="stat-label">Doctrines</span><span class="stat-val">—</span></div>
+        <div class="stat-pill"><span class="stat-label">Quiz Mastery</span><span class="stat-val">—</span></div>
+      </div>
+    </div>
+
+    <nav class="chapter-nav mw-mode-nav" aria-label="Medicine Web Modes">
+      <div class="mw-mode-tabs" role="tablist">
+        <button type="button" class="nav-tab active" role="tab" aria-selected="true" data-mode="web" id="tab-web">
+          <span class="tab-num">1</span>Web Explorer
+        </button>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" data-mode="timeline" id="tab-timeline">
+          <span class="tab-num">2</span>Chrono-Patent River
+        </button>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" data-mode="atlas" id="tab-atlas">
+          <span class="tab-num">3</span>Reference Atlas
+        </button>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" data-mode="quiz" id="tab-quiz">
+          <span class="tab-num">4</span>Grandmaster Quiz
+        </button>
+      </div>
+      <div class="mw-mode-utils">
+        <button type="button" class="mw-util-btn" id="mw-random-warp" title="Warp to a random medicine (Space or R)">
+          <span class="mw-kbd-mini">R</span> Random Warp
+        </button>
+        <button type="button" class="mw-util-btn" id="mw-keys-help-btn" title="Keyboard controls (?)">
+          <span class="mw-kbd-mini">?</span> 4-Key Guide
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mw-main" id="mw-main">
+    <div id="mw-alert" class="alert-banner mw-alert" role="alert" hidden></div>
+
+    <!-- MODE 1: WEB EXPLORER -->
+    <section id="view-web" class="mw-view active" aria-label="Web Explorer">
+      <div class="mw-web-shell">
+        <div class="mw-stage-col">
+          <div class="mw-stage" id="mw-stage">
+            <!-- Top Floating Search & Discovery Strip -->
+            <div class="mw-stage-top">
+              <div class="mw-search-wrap">
+                <span class="mw-search-icon" aria-hidden="true">⌕</span>
+                <input type="text" id="mw-web-search" class="mw-search-input" placeholder="Jump to medicine, INN, or brand (Doliprane, Voltarène, Ozempic…)  [/]" autocomplete="off" aria-label="Search medicines and brands">
+                <div id="mw-web-search-results" class="mw-search-dropdown" hidden></div>
+              </div>
+              <div class="mw-stage-actions">
+                <button type="button" class="mw-chip-btn" id="mw-path-toggle" aria-expanded="false">⇄ Connect A → B</button>
+                <div class="mw-seg-toggle" role="group" aria-label="Graph view density">
+                  <button type="button" class="mw-seg-btn active" data-graph-view="halo" id="mw-view-halo">Local Halo</button>
+                  <button type="button" class="mw-seg-btn" data-graph-view="full" id="mw-view-full">Full Web</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pathfinder Bar (collapsible) -->
+            <div class="mw-path-bar" id="mw-path-bar" hidden>
+              <div class="mw-path-form">
+                <label class="mw-path-field">
+                  <span>From</span>
+                  <select id="mw-path-from" aria-label="Pathfinder start medicine"></select>
+                </label>
+                <span class="mw-path-arrow" aria-hidden="true">→</span>
+                <label class="mw-path-field">
+                  <span>To</span>
+                  <select id="mw-path-to" aria-label="Pathfinder destination medicine"></select>
+                </label>
+                <button type="button" class="btn small" id="mw-path-run">Trace Path</button>
+                <button type="button" class="btn small secondary" id="mw-path-clear">Clear</button>
+              </div>
+              <div class="mw-path-output" id="mw-path-output"></div>
+            </div>
+
+            <!-- Fog-of-War Discovery HUD & Walked Trail -->
+            <div class="mw-discovery-hud" id="mw-discovery-hud">
+              <div class="mw-fog-summary">
+                <span class="mw-fog-dot" aria-hidden="true"></span>
+                <span id="mw-fog-text">Explored 0 / 0 medicines</span>
+                <div class="mw-fog-track" aria-hidden="true"><div class="mw-fog-fill" id="mw-fog-fill"></div></div>
+              </div>
+              <div class="mw-trail-strip" id="mw-trail-strip" aria-label="Walked trail"></div>
+            </div>
+
+            <!-- D3 SVG Spatial Canvas -->
+            <div class="mw-canvas-wrap" id="mw-canvas-wrap">
+              <svg id="mw-graph-svg" role="img" aria-label="Interactive Medicine Web graph"></svg>
+            </div>
+
+            <!-- Bottom-Left Floating 4-KEY COMPASS HUD -->
+            <div class="mw-compass-hud" id="mw-compass-hud" aria-label="4-Key Navigation Compass"></div>
+
+            <!-- Bottom-Right Zoom & Modality Legend -->
+            <div class="mw-stage-bottom-right">
+              <div class="mw-zoom-controls">
+                <button type="button" class="mw-icon-btn" id="mw-zoom-in" title="Zoom in">+</button>
+                <button type="button" class="mw-icon-btn" id="mw-zoom-out" title="Zoom out">−</button>
+                <button type="button" class="mw-icon-btn" id="mw-zoom-reset" title="Center / Fit view">⌖</button>
+              </div>
+              <details class="mw-legend-pop">
+                <summary>Modality Key</summary>
+                <div class="mw-legend-grid" id="mw-modality-legend"></div>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sticky Dossier Inspector -->
+        <aside class="mw-dossier-col" aria-label="Medicine Dossier Inspector">
+          <div class="mw-dossier" id="mw-dossier">
+            <div class="mw-loading-state">Loading Medicine Web knowledge graph…</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MODE 2: CHRONO-PATENT RIVER (1796–2035 TIMELINE) -->
+    <section id="view-timeline" class="mw-view" hidden aria-label="Chrono-Patent River Timeline">
+      <div class="mw-container">
+        <div class="mw-section-head">
+          <div>
+            <div class="story-kicker">MODE 2 · 1796–2035 CHRONO-PATENT RIVER</div>
+            <h2>Discovery, Approval &amp; Global Patent Cliff Divergence</h2>
+            <p>Navigate chronologically with <kbd>←</kbd><kbd>→</kbd> and switch modality swimlanes with <kbd>↑</kbd><kbd>↓</kbd>. Press <kbd>Enter</kbd> to warp into Web Mode for the highlighted medicine.</p>
+          </div>
+          <div class="mw-tl-controls">
+            <div class="mw-filter-pills" id="mw-tl-filters">
+              <button type="button" class="mw-pill-btn active" data-tl-filter="all">All Medicines</button>
+              <button type="button" class="mw-pill-btn" data-tl-filter="cliff_2025_2035">2025–2035 Cliff Wave</button>
+              <button type="button" class="mw-pill-btn" data-tl-filter="topicals">Topicals &amp; Creams</button>
+              <button type="button" class="mw-pill-btn" data-tl-filter="biologics">Biologics &amp; Biosimilars</button>
+              <button type="button" class="mw-pill-btn" data-tl-filter="divergent">US vs EU/IN Divergence</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mw-tl-card">
+          <div class="mw-tl-legend">
+            <span class="legend-item"><span class="mw-tl-dot disc"></span>Discovery</span>
+            <span class="legend-item"><span class="mw-tl-bar"></span>Exclusivity Span (Approval → Effective LOE)</span>
+            <span class="legend-item"><span class="mw-tl-mark us"></span>US LOE</span>
+            <span class="legend-item"><span class="mw-tl-mark eu"></span>EU / FR LOE</span>
+            <span class="legend-item"><span class="mw-tl-mark ind"></span>India LOE</span>
+            <span class="mw-tl-kbd-hint">Keys: <kbd>←</kbd><kbd>→</kbd> chronological · <kbd>↑</kbd><kbd>↓</kbd> lane · <kbd>Enter</kbd> open in Web</span>
+          </div>
+          <div class="mw-tl-svg-wrap" id="mw-tl-svg-wrap"></div>
+        </div>
+
+        <div class="card mw-tl-detail" id="mw-tl-detail"></div>
+      </div>
+    </section>
+
+    <!-- MODE 3: REFERENCE ATLAS WORKBENCH -->
+    <section id="view-atlas" class="mw-view" hidden aria-label="Reference Atlas Workbench">
+      <div class="mw-container">
+        <div class="mw-section-head">
+          <div>
+            <div class="story-kicker">MODE 3 · CROSS-BORDER, LAW &amp; MANUFACTURING WORKBENCH</div>
+            <h2>Global Brand Translator &amp; Pharmacology Encyclopedia</h2>
+            <p>Translate brand names across US, France, UK, India, Japan and Canada, filter by dosage form or patent cliff window, and browse all IP doctrines, manufacturing platforms, routes, and WHO INN stems.</p>
+          </div>
+          <div class="mw-atlas-subtabs" role="tablist" id="mw-atlas-subtabs">
+            <button type="button" class="mw-pill-btn active" data-atlas-tab="medicines">Medicines &amp; Brands</button>
+            <button type="button" class="mw-pill-btn" data-atlas-tab="doctrines">IP Law Doctrines</button>
+            <button type="button" class="mw-pill-btn" data-atlas-tab="platforms">Manufacturing Platforms</button>
+            <button type="button" class="mw-pill-btn" data-atlas-tab="routes">Application Methods</button>
+            <button type="button" class="mw-pill-btn" data-atlas-tab="stems">WHO INN Stems</button>
+          </div>
+        </div>
+
+        <div id="mw-atlas-body"></div>
+      </div>
+    </section>
+
+    <!-- MODE 4: GRANDMASTER STUDY QUIZ ARENA -->
+    <section id="view-quiz" class="mw-view" hidden aria-label="Grandmaster Study Quiz Arena">
+      <div class="mw-container mw-quiz-container">
+        <div class="mw-section-head">
+          <div>
+            <div class="story-kicker">MODE 4 · GRANDMASTER STUDY ARENA</div>
+            <h2>4-Key Pharmacology, Cross-Border &amp; IP Law Quiz</h2>
+            <p>Play 100% with the 4 keys: <kbd>↑</kbd> Choice A · <kbd>→</kbd> Choice B · <kbd>↓</kbd> Choice C · <kbd>←</kbd> Choice D, then any arrow or <kbd>Enter</kbd> for the next question.</p>
+          </div>
+          <div class="mw-quiz-mastery-box" id="mw-quiz-mastery-box"></div>
+        </div>
+
+        <div class="mw-quiz-cat-bar" id="mw-quiz-cat-bar" role="group" aria-label="Quiz categories"></div>
+        <div class="mw-quiz-stage" id="mw-quiz-stage"></div>
+        <div class="mw-quiz-domain-strip" id="mw-quiz-domain-strip"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="atlas-footer mw-footer">
+    <span>MedicineAtlas Sub-Dashboard 21 · Standalone route <code>/medweb</code> · Educational reference atlas, not for clinical prescribing</span>
+    <span class="mono" id="mw-footer-status">Loading Medicine Web…</span>
+  </footer>
+
+  <!-- Reference Modal (Doctrine / Manufacturing Platform / Application Method / Help) -->
+  <div id="mw-modal" class="mw-modal" role="dialog" aria-modal="true" aria-labelledby="mw-modal-title" hidden>
+    <div class="mw-modal-backdrop" data-modal-close></div>
+    <div class="mw-modal-card">
+      <div class="mw-modal-head">
+        <div>
+          <div class="story-kicker" id="mw-modal-kicker">REFERENCE</div>
+          <h3 id="mw-modal-title">Details</h3>
+        </div>
+        <button type="button" class="mw-modal-close" data-modal-close aria-label="Close modal">×</button>
+      </div>
+      <div class="mw-modal-body" id="mw-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Tooltip -->
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="/vendor/d3.v7.min.js"></script>
+  <script src="/subnav.js?v=48"></script>
+  <script src="/medweb_app.js?v=2"></script>
+</body>
+</html>

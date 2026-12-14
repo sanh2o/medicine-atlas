@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Hospital Simulator: frugal high-volume vs premium academic, one bypass operation step by step</title>
+  <meta name="description" content="Slide one coronary bypass patient from a frugal, high-volume hospital model to a premium academic one and watch cost, staff time, throughput and modelled outcomes change at every step. Educational model.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=47">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>Hospital Simulator · One Bypass, Two Philosophies</h1>
+        <p class="brand-sub"><strong>Frugal high-volume (Narayana-style) ↔ premium academic (Houston-style)</strong>: one coronary bypass patient followed through eight steps. Slide the parameters and watch who touches the patient, how long each step takes, what it costs and what it does to outcomes.</p>
+      </div>
+      <div class="masthead-stats" id="hs-stats"></div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-hs" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 13 · Standalone route <code>/hospital-sim</code> · Illustrative model of archetypes, not either hospital's internal data · not clinical or investment advice</span>
+    <span class="mono" id="footer-status">Loading…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="/vendor/d3.v7.min.js"></script>
+  <script src="/subnav.js?v=47"></script>
+  <script src="/charts.js?v=47"></script>
+  <script src="/hospitalsim_app.js?v=47"></script>
+</body>
+</html>

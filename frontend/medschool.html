@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · How Doctors Are Made: medical school year by year and how specialties differ</title>
+  <meta name="description" content="What medical students learn in each year in India (MBBS), the US and the UK, the road to residency and super-specialty, and how 19 specialties differ, with a worked case for each. Educational overview.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=47">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>How Doctors Are Made</h1>
+        <p class="brand-sub"><strong>From the dissection hall to the operating theatre</strong>: what medical students learn each year in India, the US and the UK, the road through internship, residency and super-specialty, and how 19 specialties differ in the work, the skills and the patients, with one worked case each.</p>
+      </div>
+      <div class="masthead-stats" id="ms-stats"></div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-ms" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 12 · Standalone route <code>/med-school</code> · Educational overview, not career or clinical advice</span>
+    <span class="mono" id="footer-status">Loading…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="/vendor/d3.v7.min.js"></script>
+  <script src="/subnav.js?v=47"></script>
+  <script src="/charts.js?v=47"></script>
+  <script src="/medschool_app.js?v=47"></script>
+</body>
+</html>

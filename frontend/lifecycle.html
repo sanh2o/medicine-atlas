@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Sub-Dashboard 01: Conception → Phase 4 Lifecycle</title>
+  <meta name="description" content="Granular 10-stage, 40-subtask drug discovery, form-factor, robotics bottlenecks, company trade secrets, genomics, and continuous Phase 4 telemetry sub-dashboard.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=47">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>Conception → Manufacturing → Phase 4</h1>
+        <p class="brand-sub">Flowing process flowchart, <strong>10-stage / 40-subtask</strong> matrix, robotics bottlenecks, company trade secrets, form-factor physics &amp; full step-by-step field guide below.</p>
+      </div>
+      <div class="masthead-stats">
+        <div class="stat-pill"><span class="stat-label">Granularity</span><span class="stat-val">10 × 40 Tasks</span></div>
+        <div class="stat-pill"><span class="stat-label">Modalities</span><span class="stat-val">6 Classes</span></div>
+        <div class="stat-pill"><span class="stat-label">Case Studies</span><span class="stat-val" id="stat-cases">17 Drugs</span></div>
+        <div class="stat-pill"><span class="stat-label">Form Factors</span><span class="stat-val">8 Routes</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-lifecycle" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 01 · Standalone route <code>/lifecycle</code> · Bookmarkable URL state</span>
+    <span class="mono" id="footer-status">Loading lifecycle model…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="/vendor/d3.v7.min.js"></script>
+  <script src="/subnav.js?v=47"></script>
+  <script src="/charts.js?v=47"></script>
+  <script src="/lifecycle_app.js?v=47"></script>
+</body>
+</html>

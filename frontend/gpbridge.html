@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Sub-Dashboard 06: GP + AI clinic simulator</title>
+  <meta name="description" content="Interactive hybrid patient interaction simulator bridging MBBS General Physicians & Registered Nurses with longitudinal-EHR AI diagnostics, physical touch exams, deterministic guardrails, and grounded clinic throughput.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=47">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>GP + AI Clinic Simulator</h1>
+        <p class="brand-sub"><strong>Throughput &amp; longitudinal-memory multiplier — NOT doctor replacement.</strong> Start with the patient's pre-shared 5-year EHR, fill in the human physical touch/visual blanks AI cannot observe, run targeted clinic tests, and test 6 deterministic safety harnesses live (plus case-specific mandatory work-ups).</p>
+      </div>
+      <div class="masthead-stats">
+        <div class="stat-pill"><span class="stat-label">Routine Visits</span><span class="stat-val">~61% Triage</span></div>
+        <div class="stat-pill"><span class="stat-label">Throughput Lift</span><span class="stat-val" id="stat-lift">+62%</span></div>
+        <div class="stat-pill"><span class="stat-label">Patient Cases</span><span class="stat-val">5 Interactive</span></div>
+        <div class="stat-pill"><span class="stat-label">Safety Harnesses</span><span class="stat-val">6 Guardrails</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-gpbridge" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 06 · Standalone route <code>/gp-bridge</code> · Triage shares are estimates blended from CDC NAMCS / NHS GP / India POSEIDON (respiratory-only)</span>
+    <span class="mono" id="footer-status">Loading patient encounter simulator…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="/vendor/d3.v7.min.js"></script>
+  <script src="/subnav.js?v=47"></script>
+  <script src="/charts.js?v=47"></script>
+  <script src="/gpbridge_app.js?v=47"></script>
+</body>
+</html>

@@ -1,0 +1,411 @@
+{
+ "created": "2026-11-27",
+ "sites": {
+  "NPPA": "https://www.nppaindia.nic.in/ (Ceiling prices > Price notifications / 'Ceiling Price' search; Pharma Sahi Daam app has the same data)",
+  "JanAushadhi": "https://janaushadhi.gov.in/ProductList.aspx (Product Basket / product list with MRP)"
+ },
+ "targets": [
+  {
+   "id": "paracetamol",
+   "inn": "Paracetamol (acetaminophen)",
+   "unit_compared": "500 mg tablet",
+   "search_terms": [
+    "Acetaminophen"
+   ]
+  },
+  {
+   "id": "ibuprofen",
+   "inn": "Ibuprofen",
+   "unit_compared": "400 mg tablet",
+   "search_terms": [
+    "Ibuprofen"
+   ]
+  },
+  {
+   "id": "aspirin",
+   "inn": "Acetylsalicylic acid (aspirin)",
+   "unit_compared": "low-dose tablet",
+   "search_terms": [
+    "Aspirin"
+   ]
+  },
+  {
+   "id": "morphine",
+   "inn": "Morphine",
+   "unit_compared": "30 mg modified-release tablet",
+   "search_terms": [
+    "Morphine"
+   ]
+  },
+  {
+   "id": "amoxicillin",
+   "inn": "Amoxicillin",
+   "unit_compared": "500 mg capsule",
+   "search_terms": [
+    "Amoxicillin"
+   ]
+  },
+  {
+   "id": "co_amoxiclav",
+   "inn": "Amoxicillin + clavulanic acid",
+   "unit_compared": "500/125 mg tablet",
+   "search_terms": [
+    "Amoxicillin",
+    "Clavulanate"
+   ]
+  },
+  {
+   "id": "azithromycin",
+   "inn": "Azithromycin",
+   "unit_compared": "250 mg tablet",
+   "search_terms": [
+    "Azithromycin"
+   ]
+  },
+  {
+   "id": "ciprofloxacin",
+   "inn": "Ciprofloxacin",
+   "unit_compared": "500 mg tablet",
+   "search_terms": [
+    "Ciprofloxacin"
+   ]
+  },
+  {
+   "id": "doxycycline",
+   "inn": "Doxycycline",
+   "unit_compared": "100 mg capsule",
+   "search_terms": [
+    "Doxycycline"
+   ]
+  },
+  {
+   "id": "ceftriaxone",
+   "inn": "Ceftriaxone",
+   "unit_compared": "1 g vial",
+   "search_terms": [
+    "Ceftriaxone"
+   ]
+  },
+  {
+   "id": "metronidazole",
+   "inn": "Metronidazole",
+   "unit_compared": "500 mg tablet",
+   "search_terms": [
+    "Metronidazole"
+   ]
+  },
+  {
+   "id": "nitrofurantoin",
+   "inn": "Nitrofurantoin",
+   "unit_compared": "100 mg modified-release capsule",
+   "search_terms": [
+    "Nitrofurantoin"
+   ]
+  },
+  {
+   "id": "isoniazid",
+   "inn": "Isoniazid",
+   "unit_compared": "tablet",
+   "search_terms": [
+    "Isoniazid"
+   ]
+  },
+  {
+   "id": "rifampicin",
+   "inn": "Rifampicin (rifampin)",
+   "unit_compared": "300 mg capsule",
+   "search_terms": [
+    "Rifampin"
+   ]
+  },
+  {
+   "id": "fluconazole",
+   "inn": "Fluconazole",
+   "unit_compared": "150 mg unit",
+   "search_terms": [
+    "Fluconazole"
+   ]
+  },
+  {
+   "id": "aciclovir",
+   "inn": "Aciclovir (acyclovir)",
+   "unit_compared": "400 mg tablet",
+   "search_terms": [
+    "Acyclovir"
+   ]
+  },
+  {
+   "id": "dolutegravir",
+   "inn": "Dolutegravir",
+   "unit_compared": "50 mg tablet",
+   "search_terms": [
+    "Dolutegravir"
+   ]
+  },
+  {
+   "id": "tenofovir_df",
+   "inn": "Tenofovir disoproxil fumarate",
+   "unit_compared": "300 mg (245 mg base) tablet",
+   "search_terms": [
+    "Tenofovir Disoproxil"
+   ]
+  },
+  {
+   "id": "artemether_lumefantrine",
+   "inn": "Artemether + lumefantrine",
+   "unit_compared": "20/120 mg tablet",
+   "search_terms": [
+    "Artemether",
+    "Lumefantrine"
+   ]
+  },
+  {
+   "id": "sofosbuvir",
+   "inn": "Sofosbuvir",
+   "unit_compared": "400 mg tablet",
+   "search_terms": [
+    "Sofosbuvir"
+   ]
+  },
+  {
+   "id": "metformin",
+   "inn": "Metformin",
+   "unit_compared": "500 mg tablet",
+   "search_terms": [
+    "Metformin"
+   ]
+  },
+  {
+   "id": "gliclazide",
+   "inn": "Gliclazide",
+   "unit_compared": "80 mg tablet",
+   "search_terms": [
+    "Gliclazide"
+   ]
+  },
+  {
+   "id": "insulin_glargine",
+   "inn": "Insulin glargine",
+   "unit_compared": "1 mL of 100 units/mL",
+   "search_terms": [
+    "Insulin Glargine"
+   ]
+  },
+  {
+   "id": "levothyroxine",
+   "inn": "Levothyroxine",
+   "unit_compared": "100 microgram tablet",
+   "search_terms": [
+    "Levothyroxine"
+   ]
+  },
+  {
+   "id": "prednisolone",
+   "inn": "Prednisolone",
+   "unit_compared": "5 mg tablet",
+   "search_terms": [
+    "Prednisolone"
+   ]
+  },
+  {
+   "id": "amlodipine",
+   "inn": "Amlodipine",
+   "unit_compared": "5 mg tablet",
+   "search_terms": [
+    "Amlodipine"
+   ]
+  },
+  {
+   "id": "enalapril",
+   "inn": "Enalapril",
+   "unit_compared": "10 mg tablet",
+   "search_terms": [
+    "Enalapril"
+   ]
+  },
+  {
+   "id": "losartan",
+   "inn": "Losartan",
+   "unit_compared": "50 mg tablet",
+   "search_terms": [
+    "Losartan"
+   ]
+  },
+  {
+   "id": "hydrochlorothiazide",
+   "inn": "Hydrochlorothiazide",
+   "unit_compared": "25 mg tablet",
+   "search_terms": [
+    "Hydrochlorothiazide"
+   ]
+  },
+  {
+   "id": "bisoprolol",
+   "inn": "Bisoprolol",
+   "unit_compared": "5 mg tablet",
+   "search_terms": [
+    "Bisoprolol"
+   ]
+  },
+  {
+   "id": "atorvastatin",
+   "inn": "Atorvastatin",
+   "unit_compared": "20 mg tablet",
+   "search_terms": [
+    "Atorvastatin"
+   ]
+  },
+  {
+   "id": "furosemide",
+   "inn": "Furosemide",
+   "unit_compared": "40 mg tablet",
+   "search_terms": [
+    "Furosemide"
+   ]
+  },
+  {
+   "id": "spironolactone",
+   "inn": "Spironolactone",
+   "unit_compared": "25 mg tablet",
+   "search_terms": [
+    "Spironolactone"
+   ]
+  },
+  {
+   "id": "warfarin",
+   "inn": "Warfarin",
+   "unit_compared": "5 mg tablet",
+   "search_terms": [
+    "Warfarin"
+   ]
+  },
+  {
+   "id": "clopidogrel",
+   "inn": "Clopidogrel",
+   "unit_compared": "75 mg tablet",
+   "search_terms": [
+    "Clopidogrel"
+   ]
+  },
+  {
+   "id": "omeprazole",
+   "inn": "Omeprazole",
+   "unit_compared": "20 mg gastro-resistant capsule",
+   "search_terms": [
+    "Omeprazole"
+   ]
+  },
+  {
+   "id": "ondansetron",
+   "inn": "Ondansetron",
+   "unit_compared": "4 mg tablet",
+   "search_terms": [
+    "Ondansetron"
+   ]
+  },
+  {
+   "id": "salbutamol",
+   "inn": "Salbutamol (albuterol)",
+   "unit_compared": "any common oral unit",
+   "search_terms": [
+    "Albuterol"
+   ]
+  },
+  {
+   "id": "fluoxetine",
+   "inn": "Fluoxetine",
+   "unit_compared": "20 mg capsule",
+   "search_terms": [
+    "Fluoxetine"
+   ]
+  },
+  {
+   "id": "amitriptyline",
+   "inn": "Amitriptyline",
+   "unit_compared": "10 mg tablet",
+   "search_terms": [
+    "Amitriptyline"
+   ]
+  },
+  {
+   "id": "risperidone",
+   "inn": "Risperidone",
+   "unit_compared": "1 mg tablet",
+   "search_terms": [
+    "Risperidone"
+   ]
+  },
+  {
+   "id": "carbamazepine",
+   "inn": "Carbamazepine",
+   "unit_compared": "200 mg tablet",
+   "search_terms": [
+    "Carbamazepine"
+   ]
+  },
+  {
+   "id": "valproate",
+   "inn": "Valproic acid (sodium valproate)",
+   "unit_compared": "500 mg gastro-resistant tablet",
+   "search_terms": [
+    "Valproic"
+   ]
+  },
+  {
+   "id": "levetiracetam",
+   "inn": "Levetiracetam",
+   "unit_compared": "500 mg tablet",
+   "search_terms": [
+    "Levetiracetam"
+   ]
+  },
+  {
+   "id": "phenytoin",
+   "inn": "Phenytoin",
+   "unit_compared": "100 mg capsule",
+   "search_terms": [
+    "Phenytoin"
+   ]
+  },
+  {
+   "id": "imatinib",
+   "inn": "Imatinib",
+   "unit_compared": "400 mg tablet",
+   "search_terms": [
+    "Imatinib"
+   ]
+  },
+  {
+   "id": "tamoxifen",
+   "inn": "Tamoxifen",
+   "unit_compared": "20 mg tablet",
+   "search_terms": [
+    "Tamoxifen"
+   ]
+  },
+  {
+   "id": "methotrexate",
+   "inn": "Methotrexate",
+   "unit_compared": "2.5 mg tablet",
+   "search_terms": [
+    "Methotrexate"
+   ]
+  },
+  {
+   "id": "adalimumab",
+   "inn": "Adalimumab",
+   "unit_compared": "40 mg pre-filled syringe/pen",
+   "search_terms": [
+    "Adalimumab"
+   ]
+  },
+  {
+   "id": "allopurinol",
+   "inn": "Allopurinol",
+   "unit_compared": "100 mg tablet",
+   "search_terms": [
+    "Allopurinol"
+   ]
+  }
+ ]
+}

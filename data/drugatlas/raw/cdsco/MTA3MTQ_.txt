@@ -1,0 +1,10 @@
+               List of New Drugs 2019
+     Drug Name                   Strength   Indication           Date of approval
+
+1.   Escitalopram Tablets 15mg   15mg       For treatment of     30-sep-2019
+                                            major depressive
+                                            disorder and panic
+                                            disorders with or
+                                            without
+                                            agoraphobia
+

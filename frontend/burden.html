@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Trials vs burden: where the disease is and where drug trials go</title>
+  <meta name="description" content="43 diseases: the world's and India's burden (WHO Global Health Estimates) against the number of drug trials registered on ClinicalTrials.gov, 2015–2024. Educational use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=47">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>Trials vs Burden</h1>
+        <p class="brand-sub"><strong>Where the disease is, and where the drug trials go.</strong> For 43 diseases, the years of healthy life each one takes (WHO) against the number of drug trials testing a treatment for it (ClinicalTrials.gov), worldwide and for India.</p>
+      </div>
+      <div class="masthead-stats" id="bd-stats"></div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-bd" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 19 · Standalone route <code>/burden</code> · Data: WHO Global Health Estimates, ClinicalTrials.gov API · Educational use</span>
+    <span class="mono" id="footer-status">Loading…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="/vendor/d3.v7.min.js"></script>
+  <script src="/subnav.js?v=47"></script>
+  <script src="/charts.js?v=47"></script>
+  <script src="/burden_app.js?v=47"></script>
+</body>
+</html>

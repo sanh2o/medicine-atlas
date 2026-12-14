@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Hospital COO: a synthetic hospital month you can zoom into, patient by patient and shift by shift</title>
+  <meta name="description" content="A simulated 164-place hospital over four weeks: scrub through time, zoom into wards, open any patient record or staff workload, and test COO levers. Entirely synthetic data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=47">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>Hospital COO · Atlas General, Four Weeks</h1>
+        <p class="brand-sub"><strong>A simulated hospital month you can zoom into</strong>: every arrival, triage, doctor, test, bed, nurse shift, medicine round and discharge. Scrub through time, click any patient for their record or any nurse or doctor for their workload, and pull the COO levers. All people and data are fictional.</p>
+      </div>
+      <div class="masthead-stats" id="hc-stats"></div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-hc" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 14 · Standalone route <code>/hospital-coo</code> · Synthetic simulation: all patients, staff and records are fictional</span>
+    <span class="mono" id="footer-status">Loading…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="/vendor/d3.v7.min.js"></script>
+  <script src="/subnav.js?v=47"></script>
+  <script src="/charts.js?v=47"></script>
+  <script src="/hospitalcoo_app.js?v=47"></script>
+</body>
+</html>

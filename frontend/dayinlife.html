@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · A Day in the Life: play one shift as a nurse, ED doctor or night resident, or walk a patient journey</title>
+  <meta name="description" content="Role-play a real shift from the simulated Atlas General hospital: prioritise tasks, make NEWS2 escalation and admit/discharge decisions, and get a debrief against your simulated colleague. Synthetic and educational.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=47">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>A Day in the Life · Atlas General</h1>
+        <p class="brand-sub"><strong>Play one person's shift</strong>: a ward nurse, an ED doctor or the night resident, using the real workload of a day in the simulated hospital. Choose what to do next, make the clinical calls, then see how you did against your simulated colleague. Or walk through a patient's day from their side.</p>
+      </div>
+      <div class="masthead-stats" id="dl-stats"></div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-dl" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 15 · Standalone route <code>/day-in-the-life</code> · Synthetic and educational: not clinical guidance</span>
+    <span class="mono" id="footer-status">Loading…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="/vendor/d3.v7.min.js"></script>
+  <script src="/subnav.js?v=47"></script>
+  <script src="/charts.js?v=47"></script>
+  <script src="/dayinlife_app.js?v=47"></script>
+</body>
+</html>

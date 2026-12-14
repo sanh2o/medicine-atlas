@@ -1,0 +1,4247 @@
+{
+ "built": "2026-11-27",
+ "source": "SEC EDGAR XBRL companyfacts (data.sec.gov)",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "companies": [
+  {
+   "id": "pfizer",
+   "name": "Pfizer",
+   "ticker": "PFE",
+   "cik": "0000078003",
+   "amort_in_cogs": false,
+   "iprd_in_rd": false,
+   "note": "Acquired IPR&D is its own income-statement line. Amortization of intangibles is its own line. Seagen (2023, $43B) was a business combination, so it shows as acquisitions cash, not IPR&D.",
+   "years": {
+    "2019": {
+     "rev": {
+      "v": 40905000000,
+      "basis": "sourced",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 8054000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 12726000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2300000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 8385000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 4500000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 227000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -3497000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 11321000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 583000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 16026000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 12588000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 8043000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfOrdinaryDividends",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 8865000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 10861000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "lit": {
+      "v": -292000000,
+      "basis": "sourced",
+      "tag": "GainLossRelatedToLitigationSettlement",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 687000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000078003-22-000027",
+      "filed": "2022-02-24",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 8385000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 8385000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     },
+     "iprd": {
+      "v": 0,
+      "basis": "derived",
+      "formula": "no acquired IPR&D fact for this year; taken as 0"
+     }
+    },
+    "2020": {
+     "rev": {
+      "v": 41651000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 8484000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 11597000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1800000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 8709000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 684000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 3400000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 535000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -1213000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 7036000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 370000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 9159000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 14403000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 8440000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfOrdinaryDividends",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "lit": {
+      "v": -28000000,
+      "basis": "sourced",
+      "tag": "GainLossRelatedToLitigationSettlement",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 755000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 8709000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 9393000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2021": {
+     "rev": {
+      "v": 81288000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 30821000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 12703000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2000000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 10360000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 3469000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 3700000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 741000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": 4878000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 24311000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1852000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 21979000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 32580000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 8729000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfOrdinaryDividends",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "lit": {
+      "v": -182000000,
+      "basis": "sourced",
+      "tag": "GainLossRelatedToLitigationSettlement",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 1182000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 10360000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 13829000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2022": {
+     "rev": {
+      "v": 101175000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 34344000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 13677000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2800000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 11428000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 953000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 3600000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000078003-23-000024",
+      "filed": "2023-02-23",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 882000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -1062000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 34729000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 3328000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 31372000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 29267000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 8983000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfOrdinaryDividends",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 2000000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 22997000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "lit": {
+      "v": -230000000,
+      "basis": "sourced",
+      "tag": "GainLossRelatedToLitigationSettlement",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 872000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 11428000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 12381000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2023": {
+     "rev": {
+      "v": 59553000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 24954000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 14771000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 3700000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 10679000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 194000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 4700000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000078003-24-000039",
+      "filed": "2024-02-22",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 1968000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -222000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 1058000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": -1115000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 2119000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 8700000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 9247000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfOrdinaryDividends",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 43430000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "lit": {
+      "v": -474000000,
+      "basis": "sourced",
+      "tag": "GainLossRelatedToLitigationSettlement",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 525000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 10679000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 10873000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2024": {
+     "rev": {
+      "v": 63627000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 17851000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 14730000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 3300000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 10822000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 108000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 5300000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 1987000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -4388000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 8023000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": -28000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 8031000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 12744000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 9512000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfOrdinaryDividends",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000078003-25-000054",
+      "filed": "2025-02-27",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "lit": {
+      "v": -567000000,
+      "basis": "sourced",
+      "tag": "GainLossRelatedToLitigationSettlement",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 877000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 10822000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 10930000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2025": {
+     "rev": {
+      "v": 62579000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 16067000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 13794000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2700000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 10437000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 1613000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 1092000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -6724000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 7520000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": -266000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 7771000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 11704000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 9771000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfOrdinaryDividends",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 6927000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "lit": {
+      "v": -1057000000,
+      "basis": "sourced",
+      "tag": "GainLossRelatedToLitigationSettlement",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "taxcr": {
+      "v": 109000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxReconciliationTaxCreditsResearch",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 799000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000078003-26-000026",
+      "filed": "2026-02-26",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 10437000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 12050000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     },
+     "amort": {
+      "v": 5332000000,
+      "basis": "derived",
+      "formula": "not tagged for this year; derived as revenue \u2212 cost of sales \u2212 SG&A \u2212 R&D \u2212 IPR&D \u2212 restructuring + other income \u2212 pretax income. Check against years where it is tagged, error in $B (2019: -7.8, 2020: -0.0, 2021: +0.1, 2022: +0.5, 2023: +1.0, 2024: +0.4): usually within about $1B too high, because the income-statement restructuring line also holds acquisition-related costs; the oldest restated year does not fit."
+     }
+    }
+   }
+  },
+  {
+   "id": "merck",
+   "name": "Merck & Co.",
+   "ticker": "MRK",
+   "cik": "0000310158",
+   "amort_in_cogs": true,
+   "iprd_in_rd": true,
+   "note": "Acquired IPR&D from asset acquisitions sits inside the R&D line (e.g. Prometheus, 2023: $10.2B of the $11.4B). Amortization of intangibles sits inside cost of sales. Acceleron (2021) and Verona (2025) were business combinations.",
+   "years": {
+    "2019": {
+     "rev": {
+      "v": 39121000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 12016000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 9455000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1900000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 9724000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 1700000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 626000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -129000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 7171000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1565000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 9843000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 13440000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000310158-21-000004",
+      "filed": "2021-02-25",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 5695000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividendsCommonStock",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 4780000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 294000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + PaymentsToAcquireBusinessTwoNetOfCashAcquired + PaymentsToAcquireBusinessThreeNetOfCashAcquired",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "taxcr": {
+      "v": 116000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxReconciliationTaxCreditsResearch",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 388000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000310158-22-000003",
+      "filed": "2022-02-25",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 9724000000,
+      "basis": "derived",
+      "formula": "R&D line \u2212 acquired IPR&D (IPR&D sits inside the R&D line)"
+     },
+     "rd_headline": {
+      "v": 9724000000,
+      "basis": "derived",
+      "formula": "R&D line as reported (already includes acquired IPR&D)"
+     }
+    },
+    "2020": {
+     "rev": {
+      "v": 41518000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 13618000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 8955000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1800000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 13397000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 1800000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 575000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": 890000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 5863000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1340000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 7067000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 10253000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000310158-21-000004",
+      "filed": "2021-02-25",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 6215000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividendsCommonStock",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 1281000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 1365000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + PaymentsToAcquireBusinessTwoNetOfCashAcquired + PaymentsToAcquireBusinessThreeNetOfCashAcquired",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "taxcr": {
+      "v": 108000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxReconciliationTaxCreditsResearch",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 441000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001628280-23-005061",
+      "filed": "2023-02-24",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 13397000000,
+      "basis": "derived",
+      "formula": "R&D line \u2212 acquired IPR&D (IPR&D sits inside the R&D line)"
+     },
+     "rd_headline": {
+      "v": 13397000000,
+      "basis": "derived",
+      "formula": "R&D line as reported (already includes acquired IPR&D)"
+     }
+    },
+    "2021": {
+     "rev": {
+      "v": 48704000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 13626000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 9634000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2000000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 12245000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 1556000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 1600000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 661000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": 1341000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 13879000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1521000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 13049000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 13122000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 6610000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividendsCommonStock",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 840000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 12907000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + PaymentsToAcquireBusinessTwoNetOfCashAcquired + PaymentsToAcquireBusinessThreeNetOfCashAcquired",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "taxcr": {
+      "v": 113000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxReconciliationTaxCreditsResearch",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 479000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001628280-24-006850",
+      "filed": "2024-02-26",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 10689000000,
+      "basis": "derived",
+      "formula": "R&D line \u2212 acquired IPR&D (IPR&D sits inside the R&D line)"
+     },
+     "rd_headline": {
+      "v": 12245000000,
+      "basis": "derived",
+      "formula": "R&D line as reported (already includes acquired IPR&D)"
+     }
+    },
+    "2022": {
+     "rev": {
+      "v": 59283000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 17411000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 10042000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2200000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 13548000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 2100000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 337000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -1501000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 16444000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1918000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 14519000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 19095000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 7012000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividendsCommonStock",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + PaymentsToAcquireBusinessTwoNetOfCashAcquired + PaymentsToAcquireBusinessThreeNetOfCashAcquired",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "taxcr": {
+      "v": 117000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxReconciliationTaxCreditsResearch",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 541000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001628280-25-007732",
+      "filed": "2025-02-25",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 13548000000,
+      "basis": "derived",
+      "formula": "R&D line \u2212 acquired IPR&D (IPR&D sits inside the R&D line)"
+     },
+     "rd_headline": {
+      "v": 13548000000,
+      "basis": "derived",
+      "formula": "R&D line as reported (already includes acquired IPR&D)"
+     }
+    },
+    "2023": {
+     "rev": {
+      "v": 60115000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 16126000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 10504000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2300000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 30531000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 11409000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 2000000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 599000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -466000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 1889000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1512000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 365000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 13006000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 7445000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividendsCommonStock",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 1346000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + PaymentsToAcquireBusinessTwoNetOfCashAcquired + PaymentsToAcquireBusinessThreeNetOfCashAcquired",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "taxcr": {
+      "v": 214000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxReconciliationTaxCreditsResearch",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 645000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 19122000000,
+      "basis": "derived",
+      "formula": "R&D line \u2212 acquired IPR&D (IPR&D sits inside the R&D line)"
+     },
+     "rd_headline": {
+      "v": 30531000000,
+      "basis": "derived",
+      "formula": "R&D line as reported (already includes acquired IPR&D)"
+     }
+    },
+    "2024": {
+     "rev": {
+      "v": 64168000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 15193000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 10816000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2400000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 17938000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 3456000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 2400000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 309000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": 24000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 19936000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 2803000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 17117000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 21468000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 7840000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividendsCommonStock",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 1306000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 2090000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + PaymentsToAcquireBusinessTwoNetOfCashAcquired + PaymentsToAcquireBusinessThreeNetOfCashAcquired",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "taxcr": {
+      "v": 202000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxReconciliationTaxCreditsResearch",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 761000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 14482000000,
+      "basis": "derived",
+      "formula": "R&D line \u2212 acquired IPR&D (IPR&D sits inside the R&D line)"
+     },
+     "rd_headline": {
+      "v": 17938000000,
+      "basis": "derived",
+      "formula": "R&D line as reported (already includes acquired IPR&D)"
+     }
+    },
+    "2025": {
+     "rev": {
+      "v": 65011000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 16382000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 10733000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2300000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 15789000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 2800000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 889000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -151000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 21067000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 2804000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 18254000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 16472000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 8176000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividendsCommonStock",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 5084000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 10042000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + PaymentsToAcquireBusinessTwoNetOfCashAcquired + PaymentsToAcquireBusinessThreeNetOfCashAcquired",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "taxcr": {
+      "v": 260000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxReconciliationTaxCreditsResearch",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 820000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000310158-26-000063",
+      "filed": "2026-02-24",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 15789000000,
+      "basis": "derived",
+      "formula": "R&D line \u2212 acquired IPR&D (IPR&D sits inside the R&D line)"
+     },
+     "rd_headline": {
+      "v": 15789000000,
+      "basis": "derived",
+      "formula": "R&D line as reported (already includes acquired IPR&D)"
+     }
+    }
+   }
+  },
+  {
+   "id": "abbvie",
+   "name": "AbbVie",
+   "ticker": "ABBV",
+   "cik": "0001551152",
+   "amort_in_cogs": true,
+   "iprd_in_rd": false,
+   "note": "Acquired IPR&D and milestones is its own line. Amortization of intangibles (mostly Allergan, 2020) sits inside cost of products sold.",
+   "years": {
+    "2019": {
+     "rev": {
+      "v": 33266000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 7439000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 6942000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1100000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 6407000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 385000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 1553000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 219000000,
+      "basis": "sourced",
+      "tag": "RestructuringCharges",
+      "accn": "0001551152-20-000007",
+      "filed": "2020-02-21",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -3006000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 8426000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 544000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 7882000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 13324000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 6366000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 629000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 430000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001551152-22-000007",
+      "filed": "2022-02-18",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 6407000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 6792000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2020": {
+     "rev": {
+      "v": 45804000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 15387000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 11299000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1800000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 6379000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 1376000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 5805000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -5614000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 3398000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": -1224000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 4616000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 17588000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 7716000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 978000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 38260000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 753000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001551152-23-000011",
+      "filed": "2023-02-17",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 6379000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 7755000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2021": {
+     "rev": {
+      "v": 56197000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 17446000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 12349000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2100000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 6922000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 1124000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 7718000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -2500000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 12989000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1440000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 11542000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 22777000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 9261000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 934000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 525000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 692000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001551152-24-000011",
+      "filed": "2024-02-20",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 6922000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 8046000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2022": {
+     "rev": {
+      "v": 58054000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 17414000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 15260000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2000000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 6510000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 697000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 7689000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -2448000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 13477000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1632000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 11836000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 24943000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 10043000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 1487000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 255000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 671000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001551152-25-000020",
+      "filed": "2025-02-14",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 6510000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 7207000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2023": {
+     "rev": {
+      "v": 54318000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 20415000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 12872000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2200000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 7675000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 778000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 7946000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -4677000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 6250000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1377000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 4863000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 22839000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 10539000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 1972000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 0,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 747000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 7675000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 8453000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2024": {
+     "rev": {
+      "v": 56334000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 16904000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 14752000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2100000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 12791000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 2757000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 7622000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -3240000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 3716000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": -570000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 4278000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 18806000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 11025000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 1708000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 17493000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 911000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 12791000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 15548000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2025": {
+     "rev": {
+      "v": 61160000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 18204000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 14010000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2100000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 9096000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 5016000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 7377000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -5793000000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 6597000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 2364000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 4226000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 19030000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 11657000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 980000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 204000000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 955000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0001551152-26-000008",
+      "filed": "2026-02-20",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 9096000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 14112000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    }
+   }
+  },
+  {
+   "id": "lilly",
+   "name": "Eli Lilly",
+   "ticker": "LLY",
+   "cik": "0000059478",
+   "amort_in_cogs": true,
+   "iprd_in_rd": false,
+   "note": "Acquired IPR&D is its own line; most Lilly deals are asset acquisitions, so they appear there rather than as acquisitions cash.",
+   "years": {
+    "2019": {
+     "rev": {
+      "v": 22319500000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 4721200000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 6213800000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1100000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 5595000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 225800000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 575600000,
+      "basis": "sourced",
+      "tag": "RestructuringSettlementAndImpairmentProvisions",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -56600000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 5265900000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 628000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 8318400000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 4836600000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 2409800000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 4400000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 6917700000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 312400000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000059478-22-000068",
+      "filed": "2022-02-23",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 5595000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 5595000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     },
+     "iprd": {
+      "v": 0,
+      "basis": "derived",
+      "formula": "no acquired IPR&D fact for this year; taken as 0"
+     }
+    },
+    "2020": {
+     "rev": {
+      "v": 24539800000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 5483300000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 6121200000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1100000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 5976300000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpense",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 428200000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 131200000,
+      "basis": "sourced",
+      "tag": "RestructuringSettlementAndImpairmentProvisions",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -195500000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 7229900000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1036200000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 6193700000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 6499600000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 2687100000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 500000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 849300000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 308100000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000059478-23-000082",
+      "filed": "2023-02-22",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 5976300000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 5976300000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     },
+     "iprd": {
+      "v": 0,
+      "basis": "derived",
+      "formula": "no acquired IPR&D fact for this year; taken as 0"
+     }
+    },
+    "2021": {
+     "rev": {
+      "v": 28318400000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 7312800000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 6431600000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1240000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 6930700000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 970100000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 628800000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 316100000,
+      "basis": "sourced",
+      "tag": "RestructuringSettlementAndImpairmentProvisions",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": 51400000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 6155500000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 573800000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 5581700000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 7365900000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 3086800000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 1250000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 1494800000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + OtherPaymentsToAcquireBusinesses",
+      "accn": "0000059478-23-000082",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 342800000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000059478-24-000065",
+      "filed": "2024-02-21",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 6930700000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 7900800000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2022": {
+     "rev": {
+      "v": 28541400000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 6629800000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 6440400000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 966800000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 7190800000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 908500000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 579700000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 244600000,
+      "basis": "sourced",
+      "tag": "RestructuringSettlementAndImpairmentProvisions",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -14300000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 6806400000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 561600000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 6244800000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 7585700000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 3535800000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 1500000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 654400000,
+      "basis": "sourced",
+      "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired + OtherPaymentsToAcquireBusinesses",
+      "accn": "0000059478-23-000082",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 371100000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 7190800000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 8099300000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2023": {
+     "rev": {
+      "v": 34124000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 7082000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 7404000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1100000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 9313000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 3800000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 506000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 68000000,
+      "basis": "sourced",
+      "tag": "RestructuringSettlementAndImpairmentProvisions",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -32700000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 6554000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 1314000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 5240000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 4240000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 4069000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 750000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 1044000000,
+      "basis": "sourced",
+      "tag": "OtherPaymentsToAcquireBusinesses",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 629000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 9313000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 13113000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2024": {
+     "rev": {
+      "v": 45043000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 8418000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 8594000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 1400000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 10991000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 3280000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 553000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 861000000,
+      "basis": "sourced",
+      "tag": "RestructuringSettlementAndImpairmentProvisions",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "other_nonop": {
+      "v": -25400000,
+      "basis": "sourced",
+      "tag": "OtherNonoperatingIncomeExpense",
+      "accn": "0000059478-25-000067",
+      "filed": "2025-02-19",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 12680000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 2090000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 10590000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 8818000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 4680000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 2500000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 948000000,
+      "basis": "sourced",
+      "tag": "OtherPaymentsToAcquireBusinesses",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 646000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 10991000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 14271000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    },
+    "2025": {
+     "rev": {
+      "v": 65179000000,
+      "basis": "sourced",
+      "tag": "Revenues",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "cogs": {
+      "v": 11052000000,
+      "basis": "sourced",
+      "tag": "CostOfGoodsAndServicesSold",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "sga": {
+      "v": 11094000000,
+      "basis": "sourced",
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "adv": {
+      "v": 2900000000,
+      "basis": "sourced",
+      "tag": "AdvertisingExpense",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "rd_line": {
+      "v": 13337000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "iprd": {
+      "v": 2910000000,
+      "basis": "sourced",
+      "tag": "ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "amort": {
+      "v": 488000000,
+      "basis": "sourced",
+      "tag": "AmortizationOfIntangibleAssets",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "restr": {
+      "v": 484000000,
+      "basis": "sourced",
+      "tag": "RestructuringSettlementAndImpairmentProvisions",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "pretax": {
+      "v": 25731000000,
+      "basis": "sourced",
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "tax": {
+      "v": 5091000000,
+      "basis": "sourced",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "ni": {
+      "v": 20640000000,
+      "basis": "sourced",
+      "tag": "NetIncomeLoss",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "ocf": {
+      "v": 16813000000,
+      "basis": "sourced",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "div": {
+      "v": 5384000000,
+      "basis": "sourced",
+      "tag": "PaymentsOfDividends",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "buy": {
+      "v": 4108000000,
+      "basis": "sourced",
+      "tag": "PaymentsForRepurchaseOfCommonStock",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "acq": {
+      "v": 661000000,
+      "basis": "sourced",
+      "tag": "OtherPaymentsToAcquireBusinesses",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "sbc": {
+      "v": 626000000,
+      "basis": "sourced",
+      "tag": "ShareBasedCompensation",
+      "accn": "0000059478-26-000013",
+      "filed": "2026-02-12",
+      "form": "10-K"
+     },
+     "rd_internal": {
+      "v": 13337000000,
+      "basis": "derived",
+      "formula": "R&D line (acquired IPR&D is reported separately)"
+     },
+     "rd_headline": {
+      "v": 16247000000,
+      "basis": "derived",
+      "formula": "R&D line + acquired IPR&D line"
+     }
+    }
+   }
+  }
+ ]
+}

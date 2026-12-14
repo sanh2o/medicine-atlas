@@ -1,0 +1,1981 @@
+{
+ "countries": {
+  "BRA": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=BRA",
+    "value": 234.414252669967,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 187.117425058295,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 5.58728623856661,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=BRA",
+    "value": 5.58728623856661,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=BRA",
+    "value": 26.23070717,
+    "year": 2023
+   },
+   "pip": {
+    "cpi": 1.1929,
+    "decile1": 0.0135,
+    "decile10": 0.3933,
+    "decile2": 0.0256,
+    "decile3": 0.0356,
+    "decile4": 0.0454,
+    "decile5": 0.057,
+    "decile6": 0.0708,
+    "decile7": 0.0864,
+    "decile8": 0.1119,
+    "decile9": 0.1606,
+    "distribution_type": "micro",
+    "gini": 0.5026,
+    "mean": 26.5451,
+    "median": 16.9121,
+    "ppp": 2.4499,
+    "ppp_version": "2021",
+    "reporting_year": 2024,
+    "survey_acronym": "PNADC-E1",
+    "survey_year": 2024,
+    "url": "https://pip.worldbank.org/country-profiles/BRA",
+    "welfare_type": "income"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BRA",
+    "value": 212812405,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 2.44986319541931,
+    "year": 2021
+   }
+  },
+  "CHN": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=CHN",
+    "value": 132.59651563686,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 129.366216637456,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 7.18984737402171,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=CHN",
+    "value": 7.18984737402171,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=CHN",
+    "value": 32.17354584,
+    "year": 2023
+   },
+   "pip": {
+    "cpi": 1.02,
+    "decile1": 0.0309,
+    "decile10": 0.2836,
+    "decile2": 0.0419,
+    "decile3": 0.0519,
+    "decile4": 0.0618,
+    "decile5": 0.0724,
+    "decile6": 0.0845,
+    "decile7": 0.0994,
+    "decile8": 0.1198,
+    "decile9": 0.1538,
+    "distribution_type": "synthetic",
+    "gini": 0.3605,
+    "mean": 17.2153,
+    "median": 13.4487,
+    "ppp": null,
+    "ppp_version": "2021",
+    "reporting_year": 2022,
+    "survey_acronym": "CNIHS",
+    "survey_year": 2022,
+    "url": "https://pip.worldbank.org/country-profiles/CHN",
+    "welfare_type": "consumption"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CHN",
+    "value": 1406585000,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 4.01282787322998,
+    "year": 2021
+   }
+  },
+  "DEU": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=DEU",
+    "value": 137.797658505945,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 116.484275880085,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 0.88496895841236,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=DEU",
+    "value": 0.88496895841236,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=DEU",
+    "value": 10.7067318,
+    "year": 2024
+   },
+   "pip": {
+    "cpi": 1.0687,
+    "decile1": 0.0231,
+    "decile10": 0.2621,
+    "decile2": 0.0461,
+    "decile3": 0.0586,
+    "decile4": 0.0694,
+    "decile5": 0.0796,
+    "decile6": 0.0907,
+    "decile7": 0.1037,
+    "decile8": 0.1198,
+    "decile9": 0.1468,
+    "distribution_type": "micro",
+    "gini": 0.3366,
+    "mean": 75.8395,
+    "median": 64.1773,
+    "ppp": 0.7405,
+    "ppp_version": "2021",
+    "reporting_year": 2022,
+    "survey_acronym": "GSOEP-LIS",
+    "survey_year": 2022,
+    "url": "https://pip.worldbank.org/country-profiles/DEU",
+    "welfare_type": "income"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DEU",
+    "value": 83491249,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 0.742662,
+    "year": 2021
+   }
+  },
+  "GBR": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=GBR",
+    "value": 153.134825226558,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 123.848714629184,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 0.759473957338607,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=GBR",
+    "value": 0.759473957338607,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=GBR",
+    "value": 14.55540943,
+    "year": 2024
+   },
+   "pip": {
+    "cpi": 1,
+    "decile1": 0.0294,
+    "decile10": 0.2501,
+    "decile2": 0.0464,
+    "decile3": 0.0572,
+    "decile4": 0.0673,
+    "decile5": 0.0789,
+    "decile6": 0.0915,
+    "decile7": 0.1052,
+    "decile8": 0.1238,
+    "decile9": 0.1502,
+    "distribution_type": "micro",
+    "gini": 0.3242,
+    "mean": 64.3205,
+    "median": 54.5535,
+    "ppp": 0.7205,
+    "ppp_version": "2021",
+    "reporting_year": 2021,
+    "survey_acronym": "FRS-LIS",
+    "survey_year": 2021,
+    "url": "https://pip.worldbank.org/country-profiles/GBR",
+    "welfare_type": "income"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=GBR",
+    "value": 69487000,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 0.735537,
+    "year": 2021
+   }
+  },
+  "IDN": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IDN",
+    "value": 176.046565851866,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 156.48276998491,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 16477.8651797835,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=IDN",
+    "value": 16477.8651797835,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=IDN",
+    "value": 31.0836544,
+    "year": 2023
+   },
+   "pip": {
+    "cpi": 1.0888,
+    "decile1": 0.0351,
+    "decile10": 0.2868,
+    "decile2": 0.0474,
+    "decile3": 0.0559,
+    "decile4": 0.0635,
+    "decile5": 0.0723,
+    "decile6": 0.083,
+    "decile7": 0.0964,
+    "decile8": 0.1143,
+    "decile9": 0.1453,
+    "distribution_type": "micro",
+    "gini": 0.3443,
+    "mean": 8.7548,
+    "median": 6.7657,
+    "ppp": 5353.5596,
+    "ppp_version": "2021",
+    "reporting_year": 2025,
+    "survey_acronym": "SUSENAS",
+    "survey_year": 2025,
+    "url": "https://pip.worldbank.org/country-profiles/IDN",
+    "welfare_type": "consumption"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IDN",
+    "value": 285721236,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 5353.5595703125,
+    "year": 2021
+   }
+  },
+  "IND": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IND",
+    "value": 233.063138328863,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 192.378724699014,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 87.1584483507393,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=IND",
+    "value": 87.1584483507393,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=IND",
+    "value": 43.88510513,
+    "year": 2023
+   },
+   "pip": {
+    "cpi": 1.1582,
+    "decile1": 0.0487,
+    "decile10": 0.2052,
+    "decile2": 0.062,
+    "decile3": 0.0703,
+    "decile4": 0.0778,
+    "decile5": 0.0853,
+    "decile6": 0.0936,
+    "decile7": 0.1036,
+    "decile8": 0.1166,
+    "decile9": 0.1369,
+    "distribution_type": "micro",
+    "gini": 0.23,
+    "mean": 6.6526,
+    "median": 5.9389,
+    "ppp": 19.469,
+    "ppp_version": "2021",
+    "reporting_year": 2023,
+    "survey_acronym": "HCES",
+    "survey_year": 2023.58,
+    "url": "https://pip.worldbank.org/country-profiles/IND",
+    "welfare_type": "consumption"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IND",
+    "value": 1463865525,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 19.4689502716064,
+    "year": 2021
+   }
+  },
+  "JPN": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=JPN",
+    "value": 118.043592898576,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 105.211812269291,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 149.657926890951,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=JPN",
+    "value": 149.657926890951,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=JPN",
+    "value": 12.23568153,
+    "year": 2023
+   },
+   "pip": {
+    "cpi": 1.0023,
+    "decile1": 0.0228,
+    "decile10": 0.2429,
+    "decile2": 0.0455,
+    "decile3": 0.0588,
+    "decile4": 0.071,
+    "decile5": 0.0821,
+    "decile6": 0.0937,
+    "decile7": 0.1074,
+    "decile8": 0.1251,
+    "decile9": 0.1507,
+    "distribution_type": "micro",
+    "gini": 0.3234,
+    "mean": 48.1082,
+    "median": 42.1728,
+    "ppp": 109.2182,
+    "ppp_version": "2021",
+    "reporting_year": 2020,
+    "survey_acronym": "JHPS-KHPS-LIS",
+    "survey_year": 2020,
+    "url": "https://pip.worldbank.org/country-profiles/JPN",
+    "welfare_type": "income"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
+    "value": 123366734,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 109.444421,
+    "year": 2021
+   }
+  },
+  "KEN": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=KEN",
+    "value": 267.825894204192,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 212.472085832077,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 129.302572099377,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=KEN",
+    "value": 129.302572099377,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=KEN",
+    "value": 24.24565315,
+    "year": 2023
+   },
+   "pip": {
+    "cpi": 1.0857,
+    "decile1": 0.0288,
+    "decile10": 0.3086,
+    "decile2": 0.042,
+    "decile3": 0.0505,
+    "decile4": 0.0585,
+    "decile5": 0.0673,
+    "decile6": 0.0782,
+    "decile7": 0.0941,
+    "decile8": 0.1179,
+    "decile9": 0.1541,
+    "distribution_type": "micro",
+    "gini": 0.3853,
+    "mean": 4.4405,
+    "median": 3.215,
+    "ppp": 42.428,
+    "ppp_version": "2021",
+    "reporting_year": 2022,
+    "survey_acronym": "KCHS",
+    "survey_year": 2022.67,
+    "url": "https://pip.worldbank.org/country-profiles/KEN",
+    "welfare_type": "consumption"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KEN",
+    "value": 57532493,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 42.4279670715332,
+    "year": 2021
+   }
+  },
+  "NGA": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=NGA",
+    "value": 860.323721691846,
+    "year": 2025
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 354.296242254442,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 1518.38094813367,
+    "year": 2025
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=NGA",
+    "value": 1518.38094813367,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=NGA",
+    "value": 71.90481567,
+    "year": 2023
+   },
+   "pip": {
+    "cpi": 1.4488,
+    "decile1": 0.03,
+    "decile10": 0.2627,
+    "decile2": 0.045,
+    "decile3": 0.0552,
+    "decile4": 0.0649,
+    "decile5": 0.0757,
+    "decile6": 0.088,
+    "decile7": 0.1029,
+    "decile8": 0.1226,
+    "decile9": 0.153,
+    "distribution_type": "micro",
+    "gini": 0.3389,
+    "mean": 4.1566,
+    "median": 3.3873,
+    "ppp": 155.7235,
+    "ppp_version": "2021",
+    "reporting_year": 2022,
+    "survey_acronym": "LSS",
+    "survey_year": 2022.71,
+    "url": "https://pip.worldbank.org/country-profiles/NGA",
+    "welfare_type": "consumption"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NGA",
+    "value": 237527782,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 155.723541259766,
+    "year": 2021
+   }
+  },
+  "USA": {
+   "cpi": {
+    "indicator": "FP.CPI.TOTL",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=USA",
+    "value": 143.857336014607,
+    "year": 2024
+   },
+   "cpi_2021": {
+    "indicator": "FP.CPI.TOTL",
+    "value": 124.266413825837,
+    "year": 2021
+   },
+   "fx_at_cpi_year": {
+    "indicator": "PA.NUS.FCRF",
+    "value": 1,
+    "year": 2024
+   },
+   "fx_lcu_per_usd": {
+    "indicator": "PA.NUS.FCRF",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=USA",
+    "value": 1,
+    "year": 2025
+   },
+   "oop_pct_che": {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=USA",
+    "value": 10.92723846,
+    "year": 2023
+   },
+   "pip": {
+    "cpi": 1.1577,
+    "decile1": 0.0174,
+    "decile10": 0.3075,
+    "decile2": 0.0334,
+    "decile3": 0.0444,
+    "decile4": 0.0559,
+    "decile5": 0.0684,
+    "decile6": 0.083,
+    "decile7": 0.1011,
+    "decile8": 0.1254,
+    "decile9": 0.1635,
+    "distribution_type": "micro",
+    "gini": 0.4176,
+    "mean": 95.5953,
+    "median": 72.0654,
+    "ppp": 1,
+    "ppp_version": "2021",
+    "reporting_year": 2024,
+    "survey_acronym": "CPS-ASEC-LIS",
+    "survey_year": 2024,
+    "url": "https://pip.worldbank.org/country-profiles/USA",
+    "welfare_type": "income"
+   },
+   "pop": {
+    "indicator": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=USA",
+    "value": 341784857,
+    "year": 2025
+   },
+   "ppp_prvt_2021": {
+    "indicator": "PA.NUS.PRVT.PP",
+    "value": 1,
+    "year": 2021
+   }
+  }
+ },
+ "fetched": "2026-11-27",
+ "nadac": {
+  "adalimumab": [
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "B",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "3367.78128",
+    "ndc": "00074055402",
+    "ndc_description": "HUMIRA(CF) PEN 40 MG/0.4 ML",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "489.09300",
+    "ndc": "72606002206",
+    "ndc_description": "ADALIMUMAB-AATY(CF) 40 MG/0.4 ML SYRINGE",
+    "pricing_unit": "EA"
+   }
+  ],
+  "atorvastatin": [
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "00093505910",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "00093505998",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "00378395105",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "00378395177",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "00480358610",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "00480358698",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "00904629106",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "00904629161",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "16571013709",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "16571013710",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "16571013750",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "16714017403",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "31722042505",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "31722042510",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "31722042590",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "33342031610",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "33342031615",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "33342031644",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "42385094101",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "42385094105",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "42385094111",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "42385094190",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "42571017310",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "42571017390",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "43598009905",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "43598009987",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "43598009990",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "50228045205",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "50228045290",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "50268009411",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "50268009415",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "51079020901",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "51079020920",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "59651060790",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "59651060799",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "60290004002",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "60505257908",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "60505257909",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "67877051205",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "67877051210",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "67877051290",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "68084009801",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "68084009811",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "68382025010",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "68382025016",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70377002811",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70377002813",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70377007811",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70377007813",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70710177500",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70710177509",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70756024812",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70756024851",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "70756024890",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "72205002305",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "72205002390",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "72205002399",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "72603028301",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "72603028302",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "72603028303",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "72603040401",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "72603040402",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "75834025601",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "82009000210",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02841",
+    "ndc": "82009017710",
+    "ndc_description": "ATORVASTATIN 20 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "B",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "19.05828",
+    "ndc": "58151015677",
+    "ndc_description": "LIPITOR 20 MG TABLET",
+    "pricing_unit": "EA"
+   }
+  ],
+  "cefiderocol": [],
+  "imatinib": [
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "00093763056",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "00378224693",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "00832053303",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "00904662104",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "31722029730",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "42292004401",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "42292004403",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "43598034531",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "43598034579",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "59651024130",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "60505290103",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "62135065930",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "68001062304",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "82009008730",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.81066",
+    "ndc": "82249002130",
+    "ndc_description": "IMATINIB MESYLATE 400 MG TAB",
+    "pricing_unit": "EA"
+   }
+  ],
+  "insulin_glargine": [
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.89948",
+    "ndc": "72572042205",
+    "ndc_description": "INSULIN GLARGINE-YFGN U100 PEN",
+    "pricing_unit": "ML"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "2.89948",
+    "ndc": "72572042405",
+    "ndc_description": "INSULIN GLARGINE-YFGN U100 PEN",
+    "pricing_unit": "ML"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "5.92804",
+    "ndc": "83257001532",
+    "ndc_description": "INSULIN GLARGINE-YFGN U100 PEN",
+    "pricing_unit": "ML"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "B",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "6.16310",
+    "ndc": "00088221905",
+    "ndc_description": "LANTUS SOLOSTAR 100 UNIT/ML",
+    "pricing_unit": "ML"
+   }
+  ],
+  "metformin": [
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "00378718705",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "00904716461",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "23155084301",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "23155084305",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "23155084310",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "42385094901",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "42385094905",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "42385094911",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "43547035910",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "43547035950",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "49483062001",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "49483062010",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "49483062050",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "49483062081",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "50228010701",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "50228010705",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "50228010710",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "59651085601",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "59651085605",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "59651085699",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "60687016201",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "60687016211",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "62135068405",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "62135068418",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "62135068490",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "65862001001",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "65862001005",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "65862001099",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "67877056301",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "67877056305",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "67877056310",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "67877093205",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "67877093210",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "68094048060",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "68094048070",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "68382076001",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "68382076005",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "68382076010",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "68645030059",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "68645054559",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "68645058459",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "69367018201",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "69367018205",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "69367018210",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "69367038301",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "69367038305",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "69367038310",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "70010006501",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "70010006505",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "70010006509",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "70010006599",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "82009004710",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "82009017510",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "83301001001",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "83301001002",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "G",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "0.02372",
+    "ndc": "83301001003",
+    "ndc_description": "METFORMIN HCL 1,000 MG TABLET",
+    "pricing_unit": "EA"
+   }
+  ],
+  "reserpine": [],
+  "semaglutide": [
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "B",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "332.00355",
+    "ndc": "00169413001",
+    "ndc_description": "OZEMPIC 1 MG/DOSE (4 MG/3 ML) PEN",
+    "pricing_unit": "ML"
+   },
+   {
+    "as_of_date": "2026-11-25",
+    "classification_for_rate_setting": "B",
+    "effective_date": "2026-11-18",
+    "nadac_per_unit": "332.00355",
+    "ndc": "00169413013",
+    "ndc_description": "OZEMPIC 1 MG/DOSE (4 MG/3 ML) PEN",
+    "pricing_unit": "ML"
+   }
+  ],
+  "sofosbuvir": [],
+  "sorafenib": [],
+  "trikafta": []
+ },
+ "nadac_as_of": "2026-11-25",
+ "nadac_dataset_url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+}
