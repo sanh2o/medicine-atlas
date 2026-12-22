@@ -1,5 +1,7 @@
 # MedicineAtlas (v0.1 — Orchestrator Dashboard)
 
+**Live page:** https://sanh2o.github.io/medicine-atlas/. It needs no server: answers are prepared in advance, and custom inputs run this repository's own Python in your browser (Pyodide). Anything you add there stays in your browser tab.
+
 A comprehensive, Pareto-disciplined **Atlas of Medicines** and **Orchestrator Dashboard** built with Python (stdlib + SQLite) and **D3.js v7** unconventional visualizations.
 
 ## Quick Start

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="../pages_app.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Quality &amp; shortages: US recalls, shortages and India's drug testing</title>
+  <meta name="description" content="US drug shortages and FDA recalls since 2012 from openFDA, recalls by Indian-owned firms and why, India's own test results, and the poisoned-syrup timeline. Educational use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=47">
+</head>
+<body>
+<div role="note" style="background:#EFE3C4;color:#1F272D;font:500 13px/1.45 system-ui,sans-serif;padding:7px 16px;text-align:center">Educational project, not medical advice. Pages marked as estimates use unchecked starting figures. Anything you add stays in this browser tab.</div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>Quality &amp; Shortages</h1>
+        <p class="brand-sub"><strong>When medicines fail or run out.</strong> Every US drug recall since 2012 and every medicine in US shortage today (FDA), the share made by Indian firms and why theirs are recalled, India's own test results, and the syrups that killed children.</p>
+      </div>
+      <div class="masthead-stats" id="ql-stats"></div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-ql" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 20 · Standalone route <code>/quality</code> · Data: openFDA (FDA Drug Shortages, Enforcement Reports), answers to Parliament, WHO · Educational use</span>
+    <span class="mono" id="footer-status">Loading…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="../vendor/d3.v7.min.js"></script>
+  <script src="../subnav.js?v=47"></script>
+  <script src="../charts.js?v=47"></script>
+  <script src="../quality_app.js?v=47"></script>
+</body>
+</html>

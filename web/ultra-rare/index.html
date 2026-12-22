@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="../pages_app.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Sub-Dashboard 03: Ultra-rare medicines and why they cost $1M–$5M</title>
+  <meta name="description" content="Honest investigation into $1M–$5M ultra-rare drugs: why companies don't price at $100k for 10x market, real R&D vs M&A profit accounting, and whether AI can cut discovery costs 90%.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=47">
+</head>
+<body>
+<div role="note" style="background:#EFE3C4;color:#1F272D;font:500 13px/1.45 system-ui,sans-serif;padding:7px 16px;text-align:center">Educational project, not medical advice. Pages marked as estimates use unchecked starting figures. Anything you add stays in this browser tab.</div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>Ultra-Rare Medicines: Why $1M–$5M?</h1>
+        <p class="brand-sub">An honest economic investigation: <strong>Why not price at $100k for 10× volume?</strong> Separating real portfolio R&amp;D (including failed drugs) from M&amp;A buyout rent — and testing if AI can cut discovery 90%.</p>
+      </div>
+      <div class="masthead-stats">
+        <div class="stat-pill"><span class="stat-label">Price Band</span><span class="stat-val">$2.1M – $6.4M</span></div>
+        <div class="stat-pill"><span class="stat-label">Audited Cases</span><span class="stat-val">7 Flagships</span></div>
+        <div class="stat-pill"><span class="stat-label">Stress Test</span><span class="stat-val">$100k × 10x?</span></div>
+        <div class="stat-pill"><span class="stat-label">AI Thesis</span><span class="stat-val">-90% Discovery</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-ultrarare" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 03 · Standalone route <code>/ultra-rare</code> · SEC 10-K / ICER / JAMA Wouters grounded accounting</span>
+    <span class="mono" id="footer-status">Loading economics model…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="../vendor/d3.v7.min.js"></script>
+  <script src="../subnav.js?v=47"></script>
+  <script src="../charts.js?v=47"></script>
+  <script src="../ultrarare_app.js?v=47"></script>
+</body>
+</html>

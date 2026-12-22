@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+<script src="pages_app.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas — Global Medicine Orchestrator & Quantitative Observatory</title>
+  <meta name="description"
+    content="Deduplication-first Atlas of Medicines: formulas, AI-era clinical bottlenecks, legal & patent regimes, global affordability cliffs, SETI@home rare-disease swarm, 5% mechanistic Ayurveda & placebo science, and hard-to-crowdsource markets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=47">
+</head>
+
+<body>
+<div role="note" style="background:#EFE3C4;color:#1F272D;font:500 13px/1.45 system-ui,sans-serif;padding:7px 16px;text-align:center">Educational project, not medical advice. Pages marked as estimates use unchecked starting figures. Anything you add stays in this browser tab.</div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker">PARETO ORCHESTRATOR · WAVE 1 · ZERO-DUPLICATION SPINE</div>
+        <h1>MedicineAtlas</h1>
+        <p class="brand-sub">Formulas, AI-era clinical bottlenecks, legal/IP thickets, global affordability cliffs &amp;
+          collaborative biology — <strong>95% Modern Pharmacology</strong> · <strong>5% Mechanistic Traditional &amp;
+            Placebo</strong>.</p>
+      </div>
+      <div class="masthead-stats" id="masthead-stats">
+        <div class="stat-pill"><span class="stat-label">Epistemic Split</span><span class="stat-val" id="stat-split">95%
+            / 5%</span></div>
+        <div class="stat-pill"><span class="stat-label">Anchor Archetypes</span><span class="stat-val"
+            id="stat-meds">18</span></div>
+        <div class="stat-pill"><span class="stat-label">Open Spine Links</span><span class="stat-val"
+            id="stat-spine">10</span></div>
+        <div class="stat-pill"><span class="stat-label">Swarm Work Units</span><span class="stat-val"
+            id="stat-wu">12</span></div>
+      </div>
+    </div>
+    <nav class="chapter-nav" role="tablist" aria-label="Atlas Chapters" id="chapter-nav"></nav>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+
+    <!-- CHAPTER 1: ORCHESTRATOR & FEDERATED SPINE -->
+    <section id="view-orchestrator" class="chapter-view"></section>
+
+    <!-- SUB-DASHBOARD #1: CONCEPTION TO USE & PHASE 4 GRANULAR LIFECYCLE -->
+    <section id="view-lifecycle" class="chapter-view" hidden></section>
+
+    <!-- CHAPTER 3: COMMON TO RARE DISEASE SPECTRUM & 4-TIER TREATMENT REALITY -->
+    <section id="view-diseases" class="chapter-view" hidden></section>
+
+    <!-- CHAPTER 3: MOLECULES & AI CLINICAL BOTTLENECKS -->
+    <section id="view-bottlenecks" class="chapter-view" hidden></section>
+
+    <!-- CHAPTER 3: GLOBAL PRICING & AFFORDABILITY CLIFFS -->
+    <section id="view-economics" class="chapter-view" hidden></section>
+
+    <!-- CHAPTER 4: LEGAL, PATENT THICKETS & GEOGRAPHY -->
+    <section id="view-legal" class="chapter-view" hidden></section>
+
+    <!-- CHAPTER 5: SETI@HOME BIO SWARM & WORK UNITS -->
+    <section id="view-swarm" class="chapter-view" hidden></section>
+
+    <!-- CHAPTER 6: TRADITIONAL & PLACEBO SCIENCE (5%) -->
+    <section id="view-traditional" class="chapter-view" hidden></section>
+
+    <!-- CHAPTER 7: IMPOSSIBLE TO CROWDSOURCE & REAL MARKETS -->
+    <section id="view-markets" class="chapter-view" hidden></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas v0.1 · Built for multi-year federated medicine cartography · Data uncertainties &amp; open
+      upstream keys explicitly tracked</span>
+    <span class="mono" id="footer-status">Connected to local API</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="vendor/d3.v7.min.js"></script>
+  <script src="subnav.js?v=47"></script>
+  <script src="charts.js?v=47"></script>
+  <script src="app.js?v=47"></script>
+</body>
+
+</html>

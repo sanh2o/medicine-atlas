@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="../pages_app.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Sub-Dashboard 04: Trial size, how many patients a trial needs and what AI changes</title>
+  <meta name="description" content="Data-scientist audit of clinical trials: 16 granular sub-steps, exact minimum viable cohort N per phase, AI PROCOVA interpolation & Rule-of-Three safety floor, and where AlphaGenome fits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=47">
+</head>
+<body>
+<div role="note" style="background:#EFE3C4;color:#1F272D;font:500 13px/1.45 system-ui,sans-serif;padding:7px 16px;text-align:center">Educational project, not medical advice. Pages marked as estimates use unchecked starting figures. Anything you add stays in this browser tab.</div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>Trial Size: How Many Patients, and What AI Changes</h1>
+        <p class="brand-sub">A <strong>Data Scientist's Audit</strong> of clinical biostatistics: separating commoditisable math from genuinely hard biology, exact statistical power &amp; AI interpolation (PROCOVA / Rule-of-3 floor), and where <strong>AlphaGenome (1 Mb / 11 modalities)</strong> truly fits.</p>
+      </div>
+      <div class="masthead-stats">
+        <div class="stat-pill"><span class="stat-label">Granular Steps</span><span class="stat-val">16 Sub-Steps</span></div>
+        <div class="stat-pill"><span class="stat-label">Power Math</span><span class="stat-val">N ∝ (1-R²)/d²</span></div>
+        <div class="stat-pill"><span class="stat-label">Safety Limit</span><span class="stat-val">Rule of 3 (3/N)</span></div>
+        <div class="stat-pill"><span class="stat-label">AlphaGenome</span><span class="stat-val">1 Mb · 11 Tracks</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-trials" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 04 · Standalone route <code>/trials</code> · Exact NormalDist powering + FDA PROCOVA + AlphaGenome pipeline audit</span>
+    <span class="mono" id="footer-status">Loading trial engine…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="../vendor/d3.v7.min.js"></script>
+  <script src="../subnav.js?v=47"></script>
+  <script src="../charts.js?v=47"></script>
+  <script src="../trials_app.js?v=47"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="../pages_app.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Sub-Dashboard 05: Global Trial Expansion & Ethnic Generalizability</title>
+  <meta name="description" content="Expanding clinical trials to India, Nigeria, Brazil & emerging markets: cost/speed arbitrage, ICH E17 MRCT optimizer, pharmacogenomic allele matrix, and bilateral counter-examples of ethnic generalizability.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=47">
+</head>
+<body>
+<div role="note" style="background:#EFE3C4;color:#1F272D;font:500 13px/1.45 system-ui,sans-serif;padding:7px 16px;text-align:center">Educational project, not medical advice. Pages marked as estimates use unchecked starting figures. Anything you add stays in this browser tab.</div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1>Global Trial Expansion &amp; Ethnic Generalizability</h1>
+        <p class="brand-sub">Can cheaper clinical trials in <strong>India, Nigeria, or Brazil</strong> solve treatments for <strong>Canada &amp; the US</strong>? An honest ICH E5 / E17 audit of cost arbitrage, limitations, pharmacogenomic cliffs, and bilateral counter-examples.</p>
+      </div>
+      <div class="masthead-stats">
+        <div class="stat-pill"><span class="stat-label">Trial Markets</span><span class="stat-val">10 Countries</span></div>
+        <div class="stat-pill"><span class="stat-label">Cost Arbitrage</span><span class="stat-val">$11.5k – $62k</span></div>
+        <div class="stat-pill"><span class="stat-label">PGx Matrix</span><span class="stat-val">5 Ancestries</span></div>
+        <div class="stat-pill"><span class="stat-label">Evidence Cases</span><span class="stat-val">9 Bilateral</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-globaltrials" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 05 · Standalone route <code>/global-trials</code> · ICH E5 / E17 MRCT + PharmGKB/CPIC + FDA ODAC</span>
+    <span class="mono" id="footer-status">Loading global trial model…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="../vendor/d3.v7.min.js"></script>
+  <script src="../subnav.js?v=47"></script>
+  <script src="../charts.js?v=47"></script>
+  <script src="../globaltrials_app.js?v=47"></script>
+</body>
+</html>

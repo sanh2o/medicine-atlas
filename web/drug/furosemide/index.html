@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="../../pages_app.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicineAtlas · Drug Atlas: molecule record</title>
+  <meta name="description" content="Comparative atlas of 50 WHO essential medicines: FDA, EMA, UK NHS, Health Canada and CDSCO status, prices per unit, inactive ingredients, with a source and date on every number. Educational use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css?v=47">
+</head>
+<body>
+<div role="note" style="background:#EFE3C4;color:#1F272D;font:500 13px/1.45 system-ui,sans-serif;padding:7px 16px;text-align:center">Educational project, not medical advice. Pages marked as estimates use unchecked starting figures. Anything you add stays in this browser tab.</div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-kicker" data-subnav></div>
+        <h1 id="da-title">Drug Atlas</h1>
+        <p class="brand-sub" id="da-sub">Loading molecule…</p>
+      </div>
+      <div class="masthead-stats" id="da-stats"></div>
+    </div>
+  </header>
+
+  <main class="atlas-main">
+    <div id="global-alert" class="alert-banner" role="alert" hidden></div>
+    <section id="view-drug" class="chapter-view"></section>
+  </main>
+
+  <footer class="atlas-footer">
+    <span>MedicineAtlas Sub-Dashboard 07 · Standalone routes <code>/drugs</code> and <code>/drug/&lt;id&gt;</code> · Educational use only, not for clinical decisions</span>
+    <span class="mono" id="footer-status">Loading drug atlas…</span>
+  </footer>
+
+  <div id="d3-tooltip" class="d3-tooltip" hidden></div>
+
+  <script src="../../vendor/d3.v7.min.js"></script>
+  <script src="../../subnav.js?v=47"></script>
+  <script src="../../charts.js?v=47"></script>
+  <script src="../../drugatlas_common.js?v=47"></script>
+  <script src="../../drug_app.js?v=47"></script>
+</body>
+</html>
